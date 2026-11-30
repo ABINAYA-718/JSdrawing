@@ -1,10 +1,10 @@
 # JSdrawing
 Ex.No:07 JAVASCRIPT-BASED DRAWING APPLICATION
-Date:
-AIM
+Date:30-11-2026
+## AIM
 To develop a JavaScript-based drawing application using HTML5 Canvas to draw shapes such as Line, Rectangle, and Circle.
 
-ALGORITHM
+## ALGORITHM
 Create an HTML page.
 Add a <canvas> element to create the drawing area.
 Add a drop-down list to select the shape (Line, Rectangle, or Circle).
@@ -17,7 +17,33 @@ Use moveTo() and lineTo() for a line.
 Use strokeRect() for a rectangle.
 Use arc() for a circle.
 Display the drawn shape on the canvas.
-PROGRAM
-OUTPUT
-RESULT
+## PROGRAM
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JS Drawing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>JavaScript Drawing Application</h2>
+
+  <div class="controls">
+    <label for="shape">Shape:</label>
+    <select id="shape">
+        <option "freehand">freehand</option>
+      <option value="line">Line</option>
+      <option value="rectangle">Rectangle</option>
+      <option value="circle">Circle</option>
+    </select>
+    <button id="clearBtn">Clear</button>
+  </div>
+
+  <canvas id="canvas" width="700" height="450"></canvas>
+```
+## OUTPUT
+<img width="1920" height="1080" alt="Screenshot (62)" src="https://github.com/user-attachments/assets/318f1ba2-83e5-49ab-b70f-b02bf69fa009" />
+
+## RESULT
 A JavaScript-based drawing application was successfully developed using HTML5 Canvas. The application enables users to draw Lines, Rectangles, and Circles interactively using mouse events.
